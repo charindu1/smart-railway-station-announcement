@@ -53,7 +53,7 @@ The announcement fires only when both agree. An IR trigger with no tag is ignore
 
 ## Wiring
 
-![Circuit diagram](docs/circuit-diagram.png)
+![Circuit diagram](docs/circuit-diagram.jpg)
 
 | Component | Pin | NodeMCU Pin | Notes |
 |---|---|---|---|
